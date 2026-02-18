@@ -1,0 +1,17 @@
+@import "tailwindcss";
+/* Import de Plus Jakarta Sans avec tous les poids nécessaires */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #020617;
+  color: white;
+  -webkit-font-smoothing: antialiased; /* Rend la police plus fine et précise */
+  -moz-osx-font-smoothing: grayscale;
+}
